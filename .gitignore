@@ -1,0 +1,15 @@
+# Data and model artifacts
+data/
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+.dist/
+
+# Environment files
+.env
